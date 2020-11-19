@@ -24,7 +24,7 @@ This a project that uses an E-ink display and a raspberry pi to provide informat
 -this module provides you 5 news from your country and 5 news from selected sources.
 
 **Currency and Stocks**<br>
--this module provides you with 4 selected currencies, plus a base currency EUR, all converted to your local currency.<br>
+-this module provides you with 5 selected currencies, all converted to your local currency.<br>
 -it provides information for Bitcoin an Ethereum.<br>
 -Stocks provide information of 5 selected stocks on your local currency.
 
