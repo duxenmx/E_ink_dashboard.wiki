@@ -18,10 +18,10 @@ In here I will be providing you the links of the API's I used so you can registe
 -I decided to use a Geolocation API since it provide me the lat, long, country, region and currency codes, it provides you 2,500 calls per day <br>
 [Geolocation API](https://ipdata.co/) <br>
 
-**Tasklist:**
--I followed the instructions in this link to create your json file <br>
+**Tasklist:**<br>
+-Follow the instructions in this link to create your json file <br>
 [Tasklist instructions](https://www.analyticsvidhya.com/blog/2020/07/read-and-update-google-spreadsheets-with-python/)<br>
 
-**Meetings**
--I followed the instructions of the quickstart to create your json file <br>
+**Meetings**<br>
+-Follow the instructions of the quickstart to create your json file <br>
 [Meetings Instructions](https://developers.google.com/calendar/quickstart/python)
