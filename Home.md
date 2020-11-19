@@ -1,7 +1,7 @@
 **Welcome to the E_ink_dashboard wiki!**
 <br><br>
 
-![](https://imgur.com/l3ziapB)
+
 <br>
 This a project that uses an E-ink display and a raspberry pi to provide information in the form of a dashboard or an infocenter, it currently provides the following information: 
 
