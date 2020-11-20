@@ -1,5 +1,7 @@
 In here I will be providing you the links of the API's I used so you can register and get your keys to run the projects <br>
 
+create a "credentials" folder inside of your "e_paper_dashboard" folder, all your credentials have to be stored here <br>
+
 **Transit:** <br>
 -this module is tailored to the Vancouver, BC translink system, if you wish to apply it to a different system it will need to be reworked to your system, please let me know if you have a transit system in mind that can be added to it and I'll work on it whenever I can, or give it a try and adjust the code to your needs. <br>
 -I use the RTTI system for this module, they provide 1,000 calls per day, so make your calculations so you don't exhaust them <br>
