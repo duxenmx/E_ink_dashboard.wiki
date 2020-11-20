@@ -33,6 +33,6 @@ I created a webserver to be run in the Pi as well so you can modify all your set
 
 You can run the program with 
 
-python3 dashboard.py
+`python3 dashboard.py`
 
 This work is entirely in Python which I'm still learning, so if you find a bug or an issue please notice me about it.
