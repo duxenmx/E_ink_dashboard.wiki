@@ -30,4 +30,9 @@ This a project that uses an E-ink display and a raspberry pi to provide informat
 
 I created a webserver to be run in the Pi as well so you can modify all your settings without having to go into the settings code, I will provide instructions on how to set it up, it uses flask, WTForms and nginx, so far it works without problems.
  
+
+You can run the program with 
+
+python3 dashboard.py
+
 This work is entirely in Python which I'm still learning, so if you find a bug or an issue please notice me about it.
