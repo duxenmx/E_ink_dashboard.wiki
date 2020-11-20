@@ -2,7 +2,8 @@
 
 Before you try anything, I created a pip requirements files with all the files I have used to make the project work, try installing them using: <br>
 
-pip install -r requirements.txt
+pip install -r requirements.txt<br>
+
 
 ## **E-ink display setup** <br>
 
