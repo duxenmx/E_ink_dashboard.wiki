@@ -25,3 +25,12 @@ In here I will be providing you the links of the API's I used so you can registe
 **Meetings**<br>
 -Follow the instructions of the quickstart to create your json file <br>
 [Meetings Instructions](https://developers.google.com/calendar/quickstart/python)
+
+**Currency** <br>
+-This currency API provides you with 100 calls per hour, get your key here <br>
+[Currency API](https://www.currencyconverterapi.com/)<br>
+-The API's for bitcoin and ethereum are free and you don't need to register <br>
+
+**Stocks**<br>
+-This stocks API provides you with 5 calls per minute, get your key here <br>
+[Stocks API](https://polygon.io/)<br>
