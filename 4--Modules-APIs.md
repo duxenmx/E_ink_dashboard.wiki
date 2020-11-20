@@ -1,4 +1,4 @@
-In here I will be providing you the links of the API's I used so you can register and get your keys to run the projects <br>
+In here I will be providing you the links of the API's I used so you can register and get your keys to run the project <br>
 
 create a "credentials" folder inside of your "e_paper_dashboard" folder, all your credentials have to be stored here <br>
 
