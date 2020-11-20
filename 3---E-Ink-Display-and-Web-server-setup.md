@@ -1,6 +1,6 @@
 # **Before you start:** <br>
 
-Before you try anything, I created a pip requirements files with all the files I have used to make the project work, try installing them using: <br>
+Before you try anything, I created a pip requirements files with all the packages I have used to make the project work, try installing them using: <br>
 
 pip install -r requirements.txt<br>
 
