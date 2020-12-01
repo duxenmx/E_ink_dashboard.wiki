@@ -6,4 +6,4 @@ To do this project you require the next hardware: <br>
 -Micro SD card, min 8GB. <br>
 -Power Supply, I'm using a 5V, 3.4A, a 2.5A will work fine as well
 
--you can also try it with an external battery and see how much it would last, I haven't tried it yet since I've been coding it and needed it to be connected all the time
+-you can also try it with an external battery, last test I used a 10,000 mAh battery and lasted for 3 whole days
